@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the associated manuscript."
+title: "When Quantum Kernels Do Not Help: Nanophotonic Spectral-State Decoding"
+type: software
+version: 0.6.0
+date-released: 2026-08-25
+authors:
+  - family-names: Javani
+    given-names: Mohammad H.
+    affiliation: Clark Atlanta University
+repository-code: "https://github.com/OWNER/REPOSITORY"
+abstract: >-
+  Reproducible generation, quantum-kernel screening, classical-equivalence
+  analysis, and independent replication for paired nanophotonic spectral-state
+  decoding.
+keywords:
+  - quantum machine learning
+  - quantum kernels
+  - nanophotonics
+  - independent replication
+  - classical equivalence
+  - spectral classification
+license: MIT

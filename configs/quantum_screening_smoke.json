@@ -1,0 +1,15 @@
+{
+  "dataset_dir": "outputs/smoke_test",
+  "output_dir": "quantum_screening_outputs/smoke_test",
+  "seed": 20260825,
+  "pca_fit_cap": 100,
+  "qubit_counts": [2, 3],
+  "depths": [1],
+  "feature_maps": ["angle", "reupload", "zz", "phase_coupling"],
+  "training_sizes": [20, 40],
+  "repeats": 1,
+  "validation_cap": 20,
+  "test_cap": 20,
+  "svc_c": 10.0
+}
+

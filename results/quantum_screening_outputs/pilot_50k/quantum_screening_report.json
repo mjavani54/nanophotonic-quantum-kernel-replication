@@ -1,0 +1,72 @@
+{
+  "screening_version": "0.4.1",
+  "configuration": {
+    "dataset_dir": "outputs/pilot_50k",
+    "output_dir": "quantum_screening_outputs/pilot_50k",
+    "seed": 20260825,
+    "pca_fit_cap": 10000,
+    "qubit_counts": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "depths": [
+      1,
+      2
+    ],
+    "feature_maps": [
+      "angle",
+      "reupload",
+      "zz",
+      "phase_coupling"
+    ],
+    "training_sizes": [
+      40,
+      100,
+      250,
+      500
+    ],
+    "repeats": 5,
+    "validation_cap": 400,
+    "test_cap": 400,
+    "svc_c": 10.0
+  },
+  "pair_count": 40000,
+  "chance_balanced_accuracy": 0.25,
+  "selected_quantum_configuration": {
+    "feature_map": "angle",
+    "qubits": 4,
+    "depth": 1,
+    "encoded_dimensions": 4,
+    "data_reupload_depth": 1,
+    "single_qubit_gates": 4,
+    "two_qubit_gates": 0,
+    "statevector_dimension": 16
+  },
+  "selection_small_data_validation_balanced_accuracy": 0.44299999999999995,
+  "final_test_samples": 400,
+  "final_train_samples": 500,
+  "final_test": {
+    "selected_quantum_kernel": {
+      "balanced_accuracy": 0.45,
+      "macro_f1": 0.4309325804318237
+    },
+    "dimension_matched_rbf": {
+      "balanced_accuracy": 0.5325,
+      "macro_f1": 0.5007479809493369
+    },
+    "full_pca99_rbf": {
+      "balanced_accuracy": 0.5025,
+      "macro_f1": 0.4761473706126885
+    }
+  },
+  "selected_kernel_diagnostics": {
+    "kernel_target_alignment": 0.24182875807863505,
+    "effective_rank": 33.42002306275369,
+    "largest_eigenvalue_fraction": 0.21310475844627993,
+    "off_diagonal_mean": 0.128397282261686,
+    "off_diagonal_variance": 0.04971856552785111
+  },
+  "interpretation_rule": "A simulated quantum kernel is promising only if it reproducibly improves small-data performance or robustness over both the dimension-matched and full classical RBF baselines."
+}

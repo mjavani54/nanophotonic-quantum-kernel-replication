@@ -1,0 +1,14 @@
+{
+  "difference": {
+    "input_dimensions": 301,
+    "pca99": 95,
+    "fit_samples": 10000,
+    "participation_ratio": 27.647621154785156
+  },
+  "phase_fourier": {
+    "input_dimensions": 300,
+    "pca99": 281,
+    "fit_samples": 10000,
+    "participation_ratio": 44.5745735168457
+  }
+}

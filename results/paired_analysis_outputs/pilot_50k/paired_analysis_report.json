@@ -1,0 +1,65 @@
+{
+  "paired_analysis_version": "0.3.0",
+  "configuration": {
+    "dataset_dir": "outputs/pilot_50k",
+    "output_dir": "paired_analysis_outputs/pilot_50k",
+    "seed": 20260825,
+    "fit_cap": 10000,
+    "representations": [
+      "difference",
+      "normalized_difference",
+      "two_channel",
+      "phase_fourier"
+    ],
+    "classification_models": [
+      "dummy",
+      "logistic",
+      "linear_svm",
+      "rbf_svm",
+      "random_forest",
+      "mlp"
+    ],
+    "learning_curve_models": [
+      "logistic",
+      "rbf_svm"
+    ],
+    "learning_curve_sizes": [
+      40,
+      100,
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "learning_curve_repeats": 5,
+    "regression_models": [
+      "ridge",
+      "rbf_svr",
+      "random_forest"
+    ]
+  },
+  "pair_count": 40000,
+  "train_pairs": 28000,
+  "validation_pairs": 6000,
+  "test_pairs": 6000,
+  "classes": [
+    "systematic_thickness_bias",
+    "random_fabrication_disorder",
+    "material_index_drift",
+    "environmental_index_change"
+  ],
+  "chance_balanced_accuracy": 0.25,
+  "selected_representation": "difference",
+  "selected_classifier": "rbf_svm",
+  "selection_validation_metrics": {
+    "balanced_accuracy": 0.6281666666666668,
+    "macro_f1": 0.6156039427347815
+  },
+  "final_test_metrics": {
+    "balanced_accuracy": 0.6238333333333334,
+    "macro_f1": 0.6101606061016276
+  },
+  "best_small_data_validation_balanced_accuracy": 0.5321666666666667,
+  "go_no_go_decision": "PROCEED_TO_QUANTUM_KERNELS",
+  "decision_reason": "The paired task is learnable and does not cross the prespecified small-data triviality threshold."
+}

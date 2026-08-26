@@ -1,0 +1,364 @@
+{
+  "replication_version": "0.6.0",
+  "configuration": {
+    "dataset_dir": "outputs/replication_50k",
+    "output_dir": "replication_outputs/replication_50k",
+    "seed": 20260826,
+    "pca_fit_cap": 10000,
+    "train_cap": 500,
+    "validation_cap": 400,
+    "test_cap": 2000,
+    "stability_repeats": 20,
+    "bootstrap_repeats": 2000,
+    "physical_noise_sigmas": [
+      0.0,
+      0.001,
+      0.003,
+      0.005
+    ]
+  },
+  "dataset_seed_expected": 20260826,
+  "pair_count": 40000,
+  "preprocessing": {
+    "input_dimensions": 301,
+    "pca99": 97,
+    "fit_samples": 10000,
+    "participation_ratio": 27.69580078125
+  },
+  "frozen_model_specs": {
+    "four_class": {
+      "quantum_angle": {
+        "dimension": 12,
+        "scale": 0.5,
+        "c": 1.0
+      },
+      "analytic_product": {
+        "dimension": 12,
+        "scale": 0.5,
+        "c": 1.0
+      },
+      "rbf": {
+        "dimension": 8,
+        "c": 10.0,
+        "gamma_multiplier": 4.0
+      },
+      "linear": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "polynomial2": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "laplacian": {
+        "dimension": 12,
+        "c": 1.0
+      }
+    },
+    "fabrication_binary": {
+      "quantum_angle": {
+        "dimension": 10,
+        "scale": 1.0,
+        "c": 1.0
+      },
+      "analytic_product": {
+        "dimension": 10,
+        "scale": 1.0,
+        "c": 1.0
+      },
+      "rbf": {
+        "dimension": 12,
+        "c": 0.1,
+        "gamma_multiplier": 1.0
+      },
+      "linear": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "polynomial2": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "laplacian": {
+        "dimension": 12,
+        "c": 1.0
+      }
+    },
+    "index_binary": {
+      "quantum_angle": {
+        "dimension": 10,
+        "scale": 0.5,
+        "c": 1.0
+      },
+      "analytic_product": {
+        "dimension": 10,
+        "scale": 0.5,
+        "c": 1.0
+      },
+      "rbf": {
+        "dimension": 12,
+        "c": 1.0,
+        "gamma_multiplier": 1.0
+      },
+      "linear": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "polynomial2": {
+        "dimension": 12,
+        "c": 1.0
+      },
+      "laplacian": {
+        "dimension": 12,
+        "c": 1.0
+      }
+    }
+  },
+  "test_metrics": [
+    {
+      "task": "four_class",
+      "method": "quantum_angle",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.5445,
+      "macro_f1": 0.49628607605092007
+    },
+    {
+      "task": "four_class",
+      "method": "analytic_product",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.5445,
+      "macro_f1": 0.49628607605092007
+    },
+    {
+      "task": "four_class",
+      "method": "rbf",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.558,
+      "macro_f1": 0.5252598960858805
+    },
+    {
+      "task": "four_class",
+      "method": "linear",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.377,
+      "macro_f1": 0.3440944147595225
+    },
+    {
+      "task": "four_class",
+      "method": "polynomial2",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.4615,
+      "macro_f1": 0.4098160530306415
+    },
+    {
+      "task": "four_class",
+      "method": "laplacian",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.5425,
+      "macro_f1": 0.5208378415249135
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "quantum_angle",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7435,
+      "macro_f1": 0.7399708189474596
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "analytic_product",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7435,
+      "macro_f1": 0.7399708189474596
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "rbf",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7895,
+      "macro_f1": 0.7885649814893915
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "linear",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.5825,
+      "macro_f1": 0.5277468519520315
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "polynomial2",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7635000000000001,
+      "macro_f1": 0.7584565115758313
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "laplacian",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.792,
+      "macro_f1": 0.7915196612996344
+    },
+    {
+      "task": "index_binary",
+      "method": "quantum_angle",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.766,
+      "macro_f1": 0.7633913900755833
+    },
+    {
+      "task": "index_binary",
+      "method": "analytic_product",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.766,
+      "macro_f1": 0.7633913900755833
+    },
+    {
+      "task": "index_binary",
+      "method": "rbf",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7705,
+      "macro_f1": 0.7660115755449981
+    },
+    {
+      "task": "index_binary",
+      "method": "linear",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.5955,
+      "macro_f1": 0.5445382735635995
+    },
+    {
+      "task": "index_binary",
+      "method": "polynomial2",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.7495,
+      "macro_f1": 0.7395453584877412
+    },
+    {
+      "task": "index_binary",
+      "method": "laplacian",
+      "test_samples": 2000,
+      "balanced_accuracy": 0.768,
+      "macro_f1": 0.7626598465473146
+    }
+  ],
+  "paired_statistics": {
+    "four_class": {
+      "rbf": {
+        "delta": -0.013500000000000068,
+        "ci95_low": -0.030500000000000083,
+        "ci95_high": 0.0035000000000000586,
+        "bootstrap_probability_delta_gt_zero": 0.063,
+        "quantum_only_correct": 142,
+        "baseline_only_correct": 169,
+        "exact_p_value": 0.1402695284805502
+      },
+      "linear": {
+        "delta": 0.16749999999999998,
+        "ci95_low": 0.14649999999999996,
+        "ci95_high": 0.18951249999999994,
+        "bootstrap_probability_delta_gt_zero": 1.0,
+        "quantum_only_correct": 499,
+        "baseline_only_correct": 164,
+        "exact_p_value": 3.3251510749906913e-40
+      },
+      "polynomial2": {
+        "delta": 0.08299999999999996,
+        "ci95_low": 0.0605,
+        "ci95_high": 0.10549999999999998,
+        "bootstrap_probability_delta_gt_zero": 1.0,
+        "quantum_only_correct": 365,
+        "baseline_only_correct": 199,
+        "exact_p_value": 2.5992701046328514e-12
+      },
+      "laplacian": {
+        "delta": 0.0020000000000000018,
+        "ci95_low": -0.016000000000000125,
+        "ci95_high": 0.02100000000000002,
+        "bootstrap_probability_delta_gt_zero": 0.5875,
+        "quantum_only_correct": 191,
+        "baseline_only_correct": 187,
+        "exact_p_value": 0.8773968397363097
+      }
+    },
+    "fabrication_binary": {
+      "rbf": {
+        "delta": -0.04599999999999993,
+        "ci95_low": -0.062012500000000054,
+        "ci95_high": -0.029000000000000022,
+        "bootstrap_probability_delta_gt_zero": 0.0,
+        "quantum_only_correct": 100,
+        "baseline_only_correct": 192,
+        "exact_p_value": 7.939921214714281e-08
+      },
+      "linear": {
+        "delta": 0.16100000000000003,
+        "ci95_low": 0.13949999999999996,
+        "ci95_high": 0.18299999999999994,
+        "bootstrap_probability_delta_gt_zero": 1.0,
+        "quantum_only_correct": 484,
+        "baseline_only_correct": 162,
+        "exact_p_value": 3.745682561657584e-38
+      },
+      "polynomial2": {
+        "delta": -0.020000000000000018,
+        "ci95_low": -0.03749999999999998,
+        "ci95_high": -0.0014875000000000155,
+        "bootstrap_probability_delta_gt_zero": 0.0175,
+        "quantum_only_correct": 149,
+        "baseline_only_correct": 189,
+        "exact_p_value": 0.033740588426437707
+      },
+      "laplacian": {
+        "delta": -0.04849999999999999,
+        "ci95_low": -0.06549999999999989,
+        "ci95_high": -0.03149999999999997,
+        "bootstrap_probability_delta_gt_zero": 0.0,
+        "quantum_only_correct": 103,
+        "baseline_only_correct": 200,
+        "exact_p_value": 2.6765097583469864e-08
+      }
+    },
+    "index_binary": {
+      "rbf": {
+        "delta": -0.0044999999999999485,
+        "ci95_low": -0.013500000000000068,
+        "ci95_high": 0.005499999999999949,
+        "bootstrap_probability_delta_gt_zero": 0.17,
+        "quantum_only_correct": 46,
+        "baseline_only_correct": 55,
+        "exact_p_value": 0.4261600154669939
+      },
+      "linear": {
+        "delta": 0.17049999999999998,
+        "ci95_low": 0.15050000000000008,
+        "ci95_high": 0.19199999999999995,
+        "bootstrap_probability_delta_gt_zero": 1.0,
+        "quantum_only_correct": 461,
+        "baseline_only_correct": 120,
+        "exact_p_value": 4.5957981552822305e-48
+      },
+      "polynomial2": {
+        "delta": 0.01649999999999996,
+        "ci95_low": 0.0035000000000000586,
+        "ci95_high": 0.030000000000000027,
+        "bootstrap_probability_delta_gt_zero": 0.9925,
+        "quantum_only_correct": 118,
+        "baseline_only_correct": 85,
+        "exact_p_value": 0.024466825359215676
+      },
+      "laplacian": {
+        "delta": -0.0020000000000000018,
+        "ci95_low": -0.013000000000000012,
+        "ci95_high": 0.0089999999999999,
+        "bootstrap_probability_delta_gt_zero": 0.3505,
+        "quantum_only_correct": 65,
+        "baseline_only_correct": 69,
+        "exact_p_value": 0.7956287149703877
+      }
+    }
+  },
+  "angle_statevector_equals_analytic_product_predictions": true,
+  "decision": "NO_REPLICATED_PRODUCT_KERNEL_IMPROVEMENT",
+  "claim_boundary": "Any improvement is a classically computable product-kernel result, not computational quantum advantage."
+}

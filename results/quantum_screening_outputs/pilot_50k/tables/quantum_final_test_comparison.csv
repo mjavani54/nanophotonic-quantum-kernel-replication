@@ -1,0 +1,4 @@
+method,balanced_accuracy,macro_f1
+selected_quantum_kernel,0.45,0.4309325804318237
+dimension_matched_rbf,0.5325,0.5007479809493369
+full_pca99_rbf,0.5025,0.4761473706126885

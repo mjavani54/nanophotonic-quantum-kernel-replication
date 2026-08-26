@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "outputs/smoke_test",
+  "output_dir": "paired_analysis_outputs/smoke_test",
+  "seed": 20260825,
+  "fit_cap": 100,
+  "representations": ["difference", "normalized_difference"],
+  "classification_models": ["dummy", "logistic"],
+  "learning_curve_models": ["logistic"],
+  "learning_curve_sizes": [20, 40, 80],
+  "learning_curve_repeats": 2,
+  "regression_models": ["ridge"]
+}
+

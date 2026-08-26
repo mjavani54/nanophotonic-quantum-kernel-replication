@@ -1,0 +1,12 @@
+{
+  "dataset_dir": "outputs/replication_50k",
+  "output_dir": "replication_outputs/replication_50k",
+  "seed": 20260826,
+  "pca_fit_cap": 10000,
+  "train_cap": 500,
+  "validation_cap": 400,
+  "test_cap": 2000,
+  "stability_repeats": 20,
+  "bootstrap_repeats": 2000,
+  "physical_noise_sigmas": [0.0, 0.001, 0.003, 0.005]
+}

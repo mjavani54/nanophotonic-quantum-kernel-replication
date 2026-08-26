@@ -1,0 +1,16 @@
+{
+  "dataset_dir": "outputs/smoke_test",
+  "output_dir": "diagnostic_outputs/smoke_test",
+  "seed": 20260825,
+  "pca_fit_cap": 80,
+  "dimensions": [2],
+  "feature_maps": ["angle"],
+  "depths": [1],
+  "angle_scales": [1.0],
+  "c_values": [1.0],
+  "gamma_multipliers": [1.0],
+  "train_cap": 40,
+  "validation_cap": 20,
+  "test_cap": 20,
+  "robustness_sigmas": [0.0, 0.1]
+}

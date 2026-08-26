@@ -1,0 +1,14 @@
+{
+  "output_dir": "outputs/replication_50k",
+  "layer_counts": [8, 10, 12, 14, 20],
+  "base_designs_per_layer_count": 2000,
+  "thickness_min_nm": 40.0,
+  "thickness_max_nm": 200.0,
+  "wavelength_min_nm": 400.0,
+  "wavelength_max_nm": 700.0,
+  "wavelength_step_nm": 1.0,
+  "material_model": "dispersive",
+  "seed": 20260826,
+  "shard_size": 2500,
+  "noise_mode": "sampled"
+}

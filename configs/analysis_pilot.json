@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "outputs/pilot_50k",
+  "output_dir": "analysis_outputs/pilot_50k",
+  "seed": 20260825,
+  "pca_fit_cap": 10000,
+  "baseline_train_cap": 10000,
+  "models": ["dummy", "logistic", "linear_svm", "rbf_svm", "random_forest", "mlp"],
+  "learning_curve_models": ["logistic", "rbf_svm"],
+  "learning_curve_sizes": [50, 100, 250, 500, 1000, 2000],
+  "learning_curve_repeats": 5,
+  "representative_per_class": 5
+}
+

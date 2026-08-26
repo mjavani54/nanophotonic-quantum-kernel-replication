@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanophotonic-qkernel-dataset"
+version = "0.6.0"
+description = "Validated TMM dataset generator for nanophotonic quantum-kernel research"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Mohammad H. Javani"}]
+keywords = ["quantum machine learning", "quantum kernels", "nanophotonics", "replication"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Physics"
+]
+
+[project.optional-dependencies]
+analysis = [
+  "matplotlib>=3.7",
+  "pandas>=2.0",
+  "scikit-learn>=1.3"
+]
+
+[project.scripts]
+nqkd-generate = "nanoqml_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

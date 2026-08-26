@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "outputs/smoke_test",
+  "output_dir": "analysis_outputs/smoke_test",
+  "seed": 20260825,
+  "pca_fit_cap": 150,
+  "baseline_train_cap": 150,
+  "models": ["dummy", "logistic"],
+  "learning_curve_models": ["logistic"],
+  "learning_curve_sizes": [25, 50, 100],
+  "learning_curve_repeats": 2,
+  "representative_per_class": 3
+}
+

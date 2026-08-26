@@ -1,0 +1,180 @@
+{
+  "diagnostic_version": "0.5.0",
+  "configuration": {
+    "dataset_dir": "outputs/smoke_test",
+    "output_dir": "diagnostic_outputs/smoke_test",
+    "seed": 20260825,
+    "pca_fit_cap": 80,
+    "dimensions": [
+      2
+    ],
+    "feature_maps": [
+      "angle"
+    ],
+    "depths": [
+      1
+    ],
+    "angle_scales": [
+      1.0
+    ],
+    "c_values": [
+      1.0
+    ],
+    "gamma_multipliers": [
+      1.0
+    ],
+    "train_cap": 40,
+    "validation_cap": 20,
+    "test_cap": 20,
+    "robustness_sigmas": [
+      0.0,
+      0.1
+    ]
+  },
+  "pair_count": 120,
+  "preprocessing": {
+    "input_dimensions": 301,
+    "pca99": 28,
+    "fit_samples": 80,
+    "participation_ratio": 10.64808177947998
+  },
+  "depth_one_angle_reupload_max_kernel_error": 4.440892098500626e-16,
+  "validation_winners": [
+    {
+      "task": "fabrication_binary",
+      "method": "matched_rbf",
+      "feature_map": "rbf",
+      "dimension": 2,
+      "depth": 0,
+      "angle_scale": 0.0,
+      "c": 1.0,
+      "gamma_multiplier": 1.0,
+      "balanced_accuracy": 0.5833333333333334,
+      "macro_f1": 0.5555555555555556,
+      "kernel_target_alignment": NaN,
+      "effective_rank": NaN,
+      "largest_eigenvalue_fraction": NaN,
+      "off_diagonal_mean": NaN,
+      "off_diagonal_variance": NaN
+    },
+    {
+      "task": "fabrication_binary",
+      "method": "quantum",
+      "feature_map": "angle",
+      "dimension": 2,
+      "depth": 1,
+      "angle_scale": 1.0,
+      "c": 1.0,
+      "gamma_multiplier": 0.0,
+      "balanced_accuracy": 0.6666666666666666,
+      "macro_f1": 0.6666666666666666,
+      "kernel_target_alignment": 0.11464978720294701,
+      "effective_rank": 5.994544773004778,
+      "largest_eigenvalue_fraction": 0.4072375740928834,
+      "off_diagonal_mean": 0.3154531866336417,
+      "off_diagonal_variance": 0.10784055008019659
+    },
+    {
+      "task": "four_class",
+      "method": "matched_rbf",
+      "feature_map": "rbf",
+      "dimension": 2,
+      "depth": 0,
+      "angle_scale": 0.0,
+      "c": 1.0,
+      "gamma_multiplier": 1.0,
+      "balanced_accuracy": 0.4,
+      "macro_f1": 0.3333333333333333,
+      "kernel_target_alignment": NaN,
+      "effective_rank": NaN,
+      "largest_eigenvalue_fraction": NaN,
+      "off_diagonal_mean": NaN,
+      "off_diagonal_variance": NaN
+    },
+    {
+      "task": "four_class",
+      "method": "quantum",
+      "feature_map": "angle",
+      "dimension": 2,
+      "depth": 1,
+      "angle_scale": 1.0,
+      "c": 1.0,
+      "gamma_multiplier": 0.0,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4222222222222222,
+      "kernel_target_alignment": 0.3758289642160561,
+      "effective_rank": 5.278203491141016,
+      "largest_eigenvalue_fraction": 0.4126196370302994,
+      "off_diagonal_mean": 0.33457955779562953,
+      "off_diagonal_variance": 0.1274406622191082
+    },
+    {
+      "task": "index_binary",
+      "method": "matched_rbf",
+      "feature_map": "rbf",
+      "dimension": 2,
+      "depth": 0,
+      "angle_scale": 0.0,
+      "c": 1.0,
+      "gamma_multiplier": 1.0,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "kernel_target_alignment": NaN,
+      "effective_rank": NaN,
+      "largest_eigenvalue_fraction": NaN,
+      "off_diagonal_mean": NaN,
+      "off_diagonal_variance": NaN
+    },
+    {
+      "task": "index_binary",
+      "method": "quantum",
+      "feature_map": "angle",
+      "dimension": 2,
+      "depth": 1,
+      "angle_scale": 1.0,
+      "c": 1.0,
+      "gamma_multiplier": 0.0,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "kernel_target_alignment": 0.3904464734546234,
+      "effective_rank": 3.914700609529467,
+      "largest_eigenvalue_fraction": 0.5913181988136504,
+      "off_diagonal_mean": 0.49726862052643434,
+      "off_diagonal_variance": 0.12220351885375216
+    }
+  ],
+  "final_test": [
+    {
+      "method": "quantum",
+      "balanced_accuracy": 0.41666666666666663,
+      "macro_f1": 0.33035714285714285,
+      "qubits": 2.0,
+      "data_reupload_depth": 1.0,
+      "single_qubit_gates": 2.0,
+      "two_qubit_gates": 0.0,
+      "statevector_dimension": 4.0,
+      "kernel_target_alignment": 0.27936682738780927,
+      "effective_rank": 5.829655335358179,
+      "largest_eigenvalue_fraction": 0.3503527142020158,
+      "off_diagonal_mean": 0.31114151361674025,
+      "off_diagonal_variance": 0.1088147707837629
+    },
+    {
+      "method": "matched_rbf",
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.225,
+      "qubits": NaN,
+      "data_reupload_depth": NaN,
+      "single_qubit_gates": NaN,
+      "two_qubit_gates": NaN,
+      "statevector_dimension": NaN,
+      "kernel_target_alignment": NaN,
+      "effective_rank": NaN,
+      "largest_eigenvalue_fraction": NaN,
+      "off_diagonal_mean": NaN,
+      "off_diagonal_variance": NaN
+    }
+  ],
+  "decision": "QUANTUM_SIGNAL_REQUIRES_REPLICATION",
+  "interpretation": "The test split is accessed only after all hyperparameters are frozen on validation."
+}
