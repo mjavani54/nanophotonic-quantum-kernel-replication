@@ -149,20 +149,7 @@ expected checkpoints.
 - The TiO2 dispersion is a lossless reference model, not a universal deposited-film model.
 - Results apply to the specified paired multilayer benchmark and tested feature maps.
 
-## Manuscript
 
-The submission-formatted Word manuscript is available at:
-
-[paper/Quantum_Machine_Intelligence_Submission_Manuscript.docx](paper/Quantum_Machine_Intelligence_Submission_Manuscript.docx)
-
-Before public release or journal submission, replace the marked placeholders for
-email, funding, acknowledgments, and repository/archival identifiers.
-
-## Citation
-
-Citation metadata are provided in [CITATION.cff](CITATION.cff). After a DOI is
-assigned, update both `CITATION.cff` and the manuscript data/code availability
-statements.
 
 ## Licenses
 
